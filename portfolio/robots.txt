@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://piyushrawat-dev.github.io/C-language/portfolio/sitemap.xml
